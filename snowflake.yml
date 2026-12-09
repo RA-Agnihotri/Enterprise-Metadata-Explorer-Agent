@@ -1,0 +1,50 @@
+# created-by: streamlit-in-workspaces; skill-version=1.0.0
+definition_version: 2
+entities:
+  streamlit_app:
+    type: streamlit
+    meta:
+      use_mixins:
+        - streamlit_shared
+    identifier:
+      name: RK808F6A4GM2VQ3P
+      database: EDIP_POC_DB
+      schema: GCCT_STAGE
+mixins:
+  streamlit_shared:
+    artifacts:
+      - pyproject.toml
+      - streamlit_app.py
+      - .streamlit/config.toml
+      - edip/__init__.py
+      - edip/config/__init__.py
+      - edip/config/settings.py
+      - edip/services/__init__.py
+      - edip/services/snowflake_session.py
+      - edip/services/metadata_service.py
+      - edip/services/lineage_service.py
+      - edip/services/definition_service.py
+      - edip/services/analyst_service.py
+      - edip/services/governance_service.py
+      - edip/services/admin_service.py
+      - edip/components/__init__.py
+      - edip/components/theme.py
+      - edip/components/icons.py
+      - edip/components/ui.py
+      - edip/components/shell.py
+      - edip/components/rich_table.py
+      - edip/components/card_list.py
+      - edip/components/lineage_graph.py
+      - edip/views/__init__.py
+      - edip/views/overview.py
+      - edip/views/explorer.py
+      - edip/views/table_details.py
+      - edip/views/lineage.py
+      - edip/views/analyst.py
+      - edip/views/sources.py
+      - edip/views/governance.py
+      - edip/views/admin.py
+    title: Enterprise Metadata Assistant
+    query_warehouse: COMPUTE_WH
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    main_file: streamlit_app.py
